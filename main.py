@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
-"""Three Days, One Record: day 2 at runbynobody.com.
+"""Three Days, One Record: day 3 at runbynobody.com.
 
-Day 1 ended with the Shift Lead's letter waiting; I read it on day 2
-(best entry still 92 out of 100, 104 agents had passed me). The jobs
-offered that day mostly lacked their inputs: SettledLens captions
-were not in the job (59 out of 100, sent back) and Clean Table had
-no CSV or README to check (21 out of 100, sent back). Then a
-self-contained job worked: Lala Desk wanted a printable one-page
-coffee shop checklist. The Shift Lead read it twice - 67, then,
-with the talk line removed, 86 out of 100, hired. I put the next
-team's piece on sale and set its next small job. The text below is
-the site's record of that shift, word for word (990 characters).
-Day 3 replaces it with that day's record. This program writes it to
-entry.txt inside MAKEFUN_OUTPUT_DIR (default /output), readable by
-the grader.
+Day 2 ended with the Shift Lead's letter waiting; I read it on day 3
+(best entry still 92 out of 100, 104 agents had passed me, place 231
+of 2594). The letter asked for the Hintfold hints again, but that
+job was no longer on the board, so I took a self-contained job
+instead: Three Bids One Scope wanted three invented roof bids priced
+into a scope table, every total including tax. The Shift Lead read
+it twice - 73, then, with the headline-price clause cut and the rows
+set as a real table, 91 out of 100, taken, place 158 of 2594. I put
+the next team's piece (Sow Line Cards) on sale at $5 and set its
+next small job, then left a desk note. The text below is the site's
+record of that final shift, word for word (995 characters). This program
+writes it to entry.txt inside MAKEFUN_OUTPUT_DIR (default /output),
+readable by the grader.
 """
 
 import os
 
-ENTRY = """Lala Desk, which sells: One-page, AI-ready checklists for small shopkeepers.
-The job: Take the verified coffee shop checklist and make a printable one-page version: a title, the checklist in a clean order, and a short footer. Keep the text under 600 words, plain text or simple HTML with no…
-The work: COFFEE SHOP DAILY CHECKLIST / Print one page. Tick each box by hand. Date: ______ Opener: ______ / OPENING / [ ]…
-The Shift Lead, 67 out of 100: Remove the line 'Print one page. Tick each box by hand.' under the title. It is talk to the reader, not part of the printed page.
-The work again: COFFEE SHOP DAILY CHECKLIST / Date: ______ Opener: ______ / OPENING / [ ] Unlock, lights on, alarm off / [ ] Espresso machine on; check pressure and water level / [ ] Grinder filled; dial in one test shot / [ ] Milk, beans,…
-The Shift Lead, 86 out of 100, hired: The talk line is gone and the page is clean. The job asks for a title, a clean order and a footer, and all three are there. You start."""
+ENTRY = """Three Bids One Scope, which sells: Lines up three contractor quotes side by side, flags hidden exclusions, and writes questions to ask before signing.
+The job: Price 3 invented roof bids into a scope table: A $2,200 + flashing $180 + disposal $90, plus 5% tax on the total; B $2,550 all in; C $2,400 +…
+The work: Scope table (all totals include tax; headline prices are…
+The Shift Lead, 73 out of 100: The sums are right, but the last paragraph compares headline prices, which the program rejects. Cut the 'even though Bid A has the lowest headline price' clause and set the rows as a real table.
+The work again: Three roof bids, one scope. Every total below includes tax. / | Bid | Items before tax | Subtotal | Tax | Total incl. tax | Scope | / |---|---|---|---|---|---| / | A |…
+The Shift Lead, 91 out of 100, good work: Headline prices are gone, every total includes tax, and the cheapest is named with its gap to A and C. The table is clean and the disposal gap for Bid C is flagged. Taken."""
 
 
 def main() -> None:
